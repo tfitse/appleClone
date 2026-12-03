@@ -3,6 +3,41 @@
     padding: 0;
     box-sizing: border-box;
 }
+body {
+	font-size: 20px; 
+	font-family: 'Montserrat', sans-serif;
+}
+header{
+    background-color: black;
+    width: 100%;
+    padding: 10px;
+   }
+a{
+    color: rgb(161, 155, 155);
+}
+header a{
+    text-decoration: none;
+}
+
+.header-container{
+    width: 980px;
+    margin: 0 auto;
+}
+
+header ul{
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+header ul li img{
+    width: 18px;
+    display: block;
+}
+.links-wrapper a:hover{color: #fff;
+    opacity: 1;
+
+}
 .first-image-part{
    display: flex;
    justify-content: center;
@@ -64,3 +99,102 @@
     display: inline-block;
     justify-content: space-between;
 }
+
+/* footer section */
+
+  footer {
+background-color: rgb(248, 247, 247);
+  }
+  footer p{
+    padding-right: 200px;
+    padding-left: 187px;
+    margin-bottom: 24px;
+    margin-top: 21px;
+    padding-top: 20px;
+	font-size: 15px;
+  }
+ 
+.all-links-wrappers{
+    display:flex;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+    padding-top: 20px;
+    padding-left: 188px;
+    padding-right: 185px;
+	
+   }
+   .all-links-wrappers .link-wrapper-1{
+	font-size: 17px;
+   }
+   .all-links-wrappers .link-wrapper-2{
+	font-size: 17px;
+   }
+   .all-links-wrappers .link-wrapper-3{
+	font-size: 17px;
+   }
+   .all-links-wrappers .link-wrapper-4 ul{
+	font-size: 15px;
+   }
+   .all-links-wrappers .link-wrapper-5 ul{
+	font-size: 15px;
+   }
+   .all-links-wrappers .link-wrapper-4 h3{
+	font-size: 18px;}
+	.all-links-wrappers .link-wrapper-5 p{
+	font-size: 17px;}
+	.all-links-wrappers .link-wrapper-5 h3{
+	font-size: 17px;}
+   
+.all-links-wrappers ul{
+    list-style: none;
+	
+}
+
+  .all-links-wrappers a{
+    text-decoration: none;
+    color: rgb(126, 123, 123);
+  }
+  .all-links-wrappers a:hover{
+    text-decoration: underline;
+  }
+.last-footer-links ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    width: 979px;
+    padding-left: 188px;
+    padding-top: 20px;
+    text-decoration: none;
+	font-size: 15px;
+}
+.last-footer-links ul a{
+text-decoration: none;
+}
+.last-footer-links ul a:hover{
+    text-decoration: underline;
+}
+ 
+
+  .upper-text-footer{
+    color: rgb(136, 133, 133);
+    gap: 40px;
+  }
+  
+  .upper-text-footer a{
+    text-decoration: none;
+    color: rgb(83, 82, 82);
+  }
+  .upper-text-footer a:hover{
+    text-decoration: underline;
+    
+  }
+ .link-wrapper-2 h3{
+    padding-top: 20px;
+ }
+ .link-wrapper-4 h3 {
+padding-top: 20px;
+ }
+
+.link-wrapper-5 h3{
+    padding-top: 20px;
+ }
