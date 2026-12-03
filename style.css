@@ -3,6 +3,41 @@
     padding: 0;
     box-sizing: border-box;
 }
+body {
+	font-size: 20px; 
+	font-family: 'Montserrat', sans-serif;
+}
+header{
+    background-color: black;
+    width: 100%;
+    padding: 10px;
+   }
+a{
+    color: rgb(161, 155, 155);
+}
+header a{
+    text-decoration: none;
+}
+
+.header-container{
+    width: 980px;
+    margin: 0 auto;
+}
+
+header ul{
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+header ul li img{
+    width: 18px;
+    display: block;
+}
+.links-wrapper a:hover{color: #fff;
+    opacity: 1;
+
+}
 .first-image-part{
    display: flex;
    justify-content: center;
