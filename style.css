@@ -53,12 +53,14 @@ header ul li img{
 }
 .product-title{
     font-weight: 500;
-    font-size: 50px;
+    font-size: 70px;
        margin-top: 20px;
     margin-bottom: 10px;
 }
- .brief-descripation{
-       margin-top: 20px;
+ .brief-descripation
+ {  font-weight: 200;
+    font-size: 30px;
+       margin-top: 10px;
     margin-bottom: 10px;
 }
 .linke-wrappre ul li {
@@ -87,7 +89,7 @@ header ul li img{
 }
 .model-iphone{
     font-weight: 500;
-    font-size: 50px;
+    font-size: 70px;
 }
 .model-camer{
     padding-bottom: 15px;
