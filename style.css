@@ -100,6 +100,210 @@ header ul li img{
     justify-content: space-between;
 }
 
+/* section-3 */
+
+.iphones{
+	background-image: url("../images/home/iphone11-bg.jpg");
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	padding: 65px 20px;
+}
+.title-3 {
+	font-weight: 600;
+	font-size: 56px;	
+}
+.description-3{
+	font-size: 26px;
+	padding: 10px 0;
+}
+.price-3 {
+	color: #86868b; 
+	font-size: 20px;
+}
+.links-3 ul li {
+	display: inline-block;
+	padding-right: 20px;
+}
+.links-3 ul li a {
+	color: blue;
+	text-decoration: none;
+}
+.links-3 ul li a:hover {
+	color: darkblue;
+}
+.links-3 ul li a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f105";
+  padding-left: 10px;
+}
+
+/* section-4 */
+.fourth-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+.left-side-wrapper {
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	width: 48.5%;
+	margin: 1% 0.5% 0% 1%; 
+	padding-top: 54px;
+}
+.fourth-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/watch-series-5.jpg"); 
+}
+.right-side-wrapper {
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;	
+	width: 48.5%;
+	margin: 1% 1% 0% 0.5%; 
+	padding-top: 54px;
+}
+.fourth-wrapper .right-side-wrapper {
+	background-image:  url("../images/home/apple-card.jpg"); 
+}
+.description-4 {
+	max-width: 430px;
+	margin: 0 auto;
+	padding: 10px; 
+}
+.links-4 ul li {
+	display: inline-block;
+	padding-right: 20px;
+}
+.links-4 ul li a {
+	color: blue;
+	text-decoration: none;
+}
+.links-4 ul li a:hover {
+	color: darkblue;
+}
+.links-4 ul li a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f105";
+  padding-left: 10px;
+}
+
+
+/*Section-5 */
+
+.fifth-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+.fifth-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/apple-tv-background.jpg"); 
+}
+.fifth-wrapper .right-side-wrapper {
+	background-image:  url("../images/home/air-pods.jpg"); 
+	color: #fff; 
+	background-size: initial;
+	background-color: #000;
+	background-position: bottom;
+}
+.logo-5 {
+	font-size: 40px;
+	font-weight: bold;
+}
+.tvshow-logo-5 {
+	padding: 180px 0 200px;
+}
+.watch-more-5 a {
+	color: blue;
+	text-decoration: none;
+	font-size: 0.85em;
+	
+}
+.watch-more-5 a:hover{
+	color: darkblue;
+} 
+.watch-more-5 a:after {
+  font-family: "FontAwesome";
+  content: "\f144";
+  font-weight: 900;
+  padding-left: 15px;
+  
+}
+
+.links-5 {
+	padding: 15px 0;
+}
+.links-5 ul li {
+	display: inline-block;
+	padding-right: 20px;
+}
+.links-5 ul li a {
+	color: #06c;
+	text-decoration: none;
+}
+.links-5 ul li a:hover {
+	color: darkblue;
+}
+.links-5 ul li a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f105";
+  padding-left: 10px;
+}
+
+
+/*section-6 */
+
+.sixth-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+.sixth-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/macbook-pro.jpg"); 
+	background-size: initial;
+	background-color: #fafafa;
+	background-position: bottom;
+}
+.sixth-wrapper .right-side-wrapper {
+	background-image:  url("../images/home/new-ipad.jpg"); 
+}
+.title-6 {
+	font-weight: 700;
+	font-size: 45px;
+}
+.links-6 {
+	padding: 15px 0;
+}
+.links-6 ul li {
+	display: inline-block;
+	padding-right: 20px;
+}
+.links-6 ul li a {
+	color: #06c;
+	text-decoration: none;
+}
+.links-6 ul li a:hover {
+	color: darkblue;
+}
+.links-6 ul li a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f105";
+  padding-left: 10px;
+}
+
 /* footer section */
 
   footer {
