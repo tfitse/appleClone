@@ -56,9 +56,7 @@ header ul li img{
     font-size: 50px;
        margin-top: 20px;
     margin-bottom: 10px;
-}
- .brief-descripation{
-       margin-top: 20px;
+    
     margin-bottom: 10px;
 }
 .linke-wrappre ul li {
@@ -76,7 +74,7 @@ header ul li img{
    text-decoration: underline !important;
 }
 .second-part{
-    background-image:url(images/iphone11-pro-bg.jpg) ;
+    background-image:url(images/home/iphone11-pro-bg.jpg) ;
     height: 580px;
     background-position: center;
     background-repeat: no-repeat;
@@ -103,7 +101,7 @@ header ul li img{
 /* section-3 */
 
 .iphones{
-	background-image: url("../images/home/iphone11-bg.jpg");
+	background-image: url("images/home/iphone11-bg.jpg");
 	height: 580px;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -159,7 +157,7 @@ header ul li img{
 	padding-top: 54px;
 }
 .fourth-wrapper .left-side-wrapper {
-	background-image:  url("../images/home/watch-series-5.jpg"); 
+	background-image:  url("images/home/watch-series-5.jpg"); 
 }
 .right-side-wrapper {
 	height: 580px;
@@ -172,7 +170,7 @@ header ul li img{
 	padding-top: 54px;
 }
 .fourth-wrapper .right-side-wrapper {
-	background-image:  url("../images/home/apple-card.jpg"); 
+	background-image:  url("images/home/apple-card.jpg"); 
 }
 .description-4 {
 	max-width: 430px;
@@ -207,10 +205,10 @@ header ul li img{
   background: #fff;
 }
 .fifth-wrapper .left-side-wrapper {
-	background-image:  url("../images/home/apple-tv-background.jpg"); 
+	background-image:  url("images/home/apple-tv-background.jpg"); 
 }
 .fifth-wrapper .right-side-wrapper {
-	background-image:  url("../images/home/air-pods.jpg"); 
+	background-image:  url("images/home/air-pods.jpg"); 
 	color: #fff; 
 	background-size: initial;
 	background-color: #000;
@@ -271,13 +269,13 @@ header ul li img{
   background: #fff;
 }
 .sixth-wrapper .left-side-wrapper {
-	background-image:  url("../images/home/macbook-pro.jpg"); 
+	background-image:  url("images/home/macbook-pro.jpg"); 
 	background-size: initial;
 	background-color: #fafafa;
 	background-position: bottom;
 }
 .sixth-wrapper .right-side-wrapper {
-	background-image:  url("../images/home/new-ipad.jpg"); 
+	background-image:  url("images/home/new-ipad.jpg"); 
 }
 .title-6 {
 	font-weight: 700;
